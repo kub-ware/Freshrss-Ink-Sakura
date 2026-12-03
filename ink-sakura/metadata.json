@@ -1,0 +1,11 @@
+{
+  "name": "Ink & Sakura",
+  "author": "Norman",
+  "description": "Dunkles Terminal-HUD Theme für FreshRSS (Ink & Sakura, Pure Mono, dezente zweifarbige Eckenklammern & Lamellen-Halo).",
+  "version": 2.1,
+  "theme-color": "#17191a",
+  "files": [
+    "_frss.css",
+    "ink-sakura.css"
+  ]
+}
